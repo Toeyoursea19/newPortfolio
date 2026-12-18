@@ -1,15 +1,21 @@
-# Developer Portfolio
+# Toyosi — Developer Portfolio
 
-A responsive personal portfolio built with React, TypeScript, Vite, and custom CSS.
+A responsive personal portfolio built with React, TypeScript, Vite, and custom CSS. The site introduces my development focus, technical toolkit, current project work, and contact links.
 
-## Features
-- Responsive layout for desktop, tablet, and mobile
-- Accessible navigation and semantic page structure
-- Project showcase with honest project statuses
-- Skills, background, and contact sections
-- Lightweight setup with no UI framework dependency
+## Live site
 
-## Getting started
+After the first successful GitHub Pages deployment, the site will be available at:
+
+**https://toeyoursea19.github.io/newPortfolio/**
+
+## Tech stack
+- React
+- TypeScript
+- Vite
+- Custom responsive CSS
+- GitHub Actions and GitHub Pages
+
+## Run locally
 
 ```bash
 npm install
@@ -18,24 +24,38 @@ npm run dev
 
 Open the local URL printed by Vite.
 
-## Build
+## Production build
 
 ```bash
 npm run build
 npm run preview
 ```
 
-## Personalize before publishing
-1. Update the name, bio, and contact email in `src/App.tsx`.
-2. Replace the placeholder LinkedIn URL if needed.
-3. Add links to public project repositories and live demos only when they are ready.
-4. Add a professional headshot to `public/` if desired.
-5. Review every project description to ensure it accurately reflects current progress.
-
 ## Deployment
-This project can be deployed to Vercel by importing this GitHub repository. Use the default Vite settings:
-- Build command: `npm run build`
-- Output directory: `dist`
+
+A GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the site whenever changes are pushed to `main`.
+
+One-time GitHub setup:
+1. Open this repository on GitHub.
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **GitHub Actions**.
+4. Open the **Actions** tab and confirm the workflow completes successfully.
+
+The Vite base path is configured for the repository name `newPortfolio`. If the repository is renamed, update `base` in `vite.config.ts`.
+
+## Personalize before sharing
+
+- Replace `YOUR_EMAIL@example.com` in `src/App.tsx` with the professional email address you want public.
+- Replace `YOUR-LINKEDIN-URL` with your actual LinkedIn profile slug.
+- Confirm that every skill listed reflects work you can discuss and demonstrate.
+- Keep TOYVEX marked as **in development** until it is ready to launch.
+- Add live demos only when they are deployed and working.
+- Consider adding a professional headshot and project screenshots when available.
+
+## Project status
+
+This portfolio is a working personal project. The TOYVEX AI Business Assistant is separately identified as an ongoing project, not a completed commercial product.
 
 ## License
+
 MIT
